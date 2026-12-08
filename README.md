@@ -2,6 +2,7 @@
 
 # Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models
 
+[![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue.svg)](https://arxiv.org/abs/2608.05903)
 [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2608.05903-b31b1b.svg)](https://arxiv.org/abs/2608.05903)
 [![Project Page](https://img.shields.io/badge/Project-Page-1f6feb.svg)](https://haodong-yan.github.io/robust-wam-project-page/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
