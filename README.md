@@ -28,6 +28,7 @@ This repository provides faithful, runnable implementations on two action-expert
 
 ## 📢 News
 
+- **[2026-12]** 🎉 Robust-WAM is accepted to **AAAI 2027**!
 - **[2026-08]** Paper on [arXiv](https://arxiv.org/abs/2608.05903).
 - **[2026-08]** GE-Act and FastWAM backbone code released, together with the post-trained GE-Act checkpoint.
 
